@@ -50,5 +50,7 @@ sqlite3 hr.db
 
 
 Author: Praveen Guvvala
+
+
 Aspiring Data Analyst | SQL, Excel, Power BI
 
