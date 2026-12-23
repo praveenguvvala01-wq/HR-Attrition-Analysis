@@ -47,4 +47,6 @@ sqlite3 hr.db
 ![by_income_band](images/by_income_band.png)
 
 ![by_tenure](images/by_tenure.png)
+Author: Praveen Guvvala
+Aspiring Data Analyst | SQL, Excel, Power BI
 
