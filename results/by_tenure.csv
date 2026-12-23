@@ -1,0 +1,5 @@
+tenure,employees,leavers,attrition_pct
+1: 0-2 years,342,102,29.8
+2: 3-5 years,434,60,13.8
+3: 6-10 years,448,55,12.3
+4: 11+ years,246,20,8.1
